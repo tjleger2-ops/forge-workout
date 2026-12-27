@@ -1,7 +1,9 @@
-FORGE Version 2 - Muscle Growth Dashboard Update
+FORGE V3 - workout tracking update
 
-Progress > Muscle & performance now prioritizes chest, biceps, thigh, waist, left/right comparisons, and a selectable measurement history chart. Body weight remains secondary. Progress > + Measurements or + Log opens the entry form.
+Includes: exercise-specific tracking, progression dashboard, editing during active sessions, Spartan benchmark tests and race-relative recommended test dates. Also includes custom exercise creation and descriptions and an orange/black theme.
 
-Historical source: Weight Loss Tracking.xlsx / Tommy 2, 15 dated entries through December 17, 2026. The date 1//1/25 is interpreted as 2025-01-01. Historical measurements are included for December 17, 2026.
+Install: host all files in this ZIP together on an HTTPS site such as GitHub Pages. Open in Chrome on Android and select Install app or Add to Home screen. Offline cache works after the initial online load.
 
-For Android installation, host index.html, manifest.webmanifest, sw.js and icon.svg together on HTTPS, open in Chrome on your Pixel, then choose Install app / Add to Home screen. This is a PWA, not an APK. Local storage only; export backups under Settings.
+Data: uses the existing browser localStorage key forge-data and accepts previous JSON backups. Export a backup before switching versions. Previous V2 workouts and measurement entries in the same browser should remain available. Legacy workouts may only have reps and weight and cannot be safely converted to distances or durations. The historical Tommy 2 measurement data is not embedded in this public-ready source; import your personal V2 backup to retain it.
+
+Known limitations: no Google Drive sync, no native APK, no exercise photos. Spartan dates are editable and suggested benchmark dates are calculated at 12, 8, 4 and 2 weeks before each race. They are recommendations, not official Spartan rules. Overlapping tests are displayed separately and should be consolidated manually. The training progression view is a basic best-set graph, not full individualized analytics.
